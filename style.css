@@ -1,0 +1,36 @@
+body {
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: aqua;
+}
+
+nav {
+    text-decoration: none;
+    text-align: center;
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+table {
+    background: lightgray;
+    border: 2px solid black;;
+    margin: auto;
+    padding: 50px;
+    background-color: white;
+}
+
+table #car1 img, table #car2 img {
+    width: 300px;
+    height: 200px;
+    border: 2px solid rgb(255, 0, 0);
+    
+}
+
+table tr #car1 .container {
+    border: 5px solid blue;
+    display: flex;
+    justify-content: center;
+    
+    gap: 20px;
+}

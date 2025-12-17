@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Available Cars | CarZone</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f8;
+            margin: 0;
+        }
+        /* Navigation Bar */
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #0f172a;
+            padding: 15px 40px;
+        }
+        .logo {
+            color: #38bdf8;
+            font-size: 24px;
+            font-weight: bold;
+        }
+        .nav-links {
+            list-style: none;
+            display: flex;
+            gap: 25px;
+            margin: 0;
+            padding: 0;
+        }
+        .nav-links li a {
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+            padding: 6px 12px;
+            border-radius: 5px;
+        }
+        .nav-links li a:hover {
+            background-color: #2563eb;
+        }
+        h1 {
+            text-align: center;
+            margin: 30px 0;
+            color: #1e293b;
+        }
+        table {
+            width: 90%;
+            margin: auto;
+            border-collapse: collapse;
+            background-color: #ffffff;
+        }
+        th, td {
+            border: 1px solid #ccc;
+            padding: 15px;
+            text-align: center;
+        }
+        th {
+            background-color: #2563eb;
+            color: white;
+        }
+        tr:nth-child(even) {
+            background-color: #f1f5f9;
+        }
+        img {
+            width: 180px;
+            border-radius: 8px;
+        }
+        .price {
+            color: #16a34a;
+            font-weight: bold;
+        }
+        footer {
+            margin-top: 40px;
+            text-align: center;
+            background-color: #1e293b;
+            color: white;
+            padding: 15px;
+        }
+    </style>
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="logo">CarZone</div>
+    <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="car.html">Cars</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+
+<h1>Available Cars</h1>
+
+<table>
+    <tr>
+        <th>Image</th>
+        <th>Car Name</th>
+        <th>Brand</th>
+        <th>Fuel</th>
+        <th>Transmission</th>
+    </tr>
+    <tr>
+        <td><img src="/image/car1.jpg" alt="BMW"></td>
+        <td>X5</td>
+        <td>BMW</td>
+        <td>Diesel</td>
+        <td>Automatic</td>
+    </tr>
+    <tr>
+        <td><img src="/image/car2.jpg" alt="Audi"></td>
+        <td>A6</td>
+        <td>Audi</td>
+        <td>Petrol</td>
+        <td>Automatic</td>
+    </tr>
+    <tr>
+        <td><img src="/image/car3.jfif" alt="Hyundai"></td>
+        <td>Creta</td>
+        <td>Hyundai</td>
+        <td>Petrol</td>
+        <td>Manual</td>
+    </tr>
+    <tr>
+        <td><img src="/image/car4.jfif" alt="Tesla"></td>
+        <td>Model 3</td>
+        <td>Tesla</td>
+        <td>Electric</td>
+        <td>Automatic</td>
+    </tr>
+</table>
+
+<footer>
+    &copy; 2025 CarZone | All Rights Reserved by Manoj Budhathoki
+</footer>
+
+</body>
+</html>
